@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0b0816;
+  color: #efe9ff;
+  font-family: var(--font-sans);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes slow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slow-spin-rev {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.sigil-spin {
+  animation: slow-spin 42s linear infinite;
+}
+
+.sigil-spin-rev {
+  animation: slow-spin-rev 28s linear infinite;
+}
+
+@keyframes arcane-low-hp-pulse {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.32);
+  }
+}
+
+@keyframes arcane-shield-sweep {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(110%);
+  }
+}
+
+.arcane-low-hp-pulse {
+  animation: arcane-low-hp-pulse 1.1s ease-in-out infinite;
+}
+
+.arcane-shield-sweep {
+  animation: arcane-shield-sweep 2.1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcane-low-hp-pulse,
+  .arcane-shield-sweep {
+    animation: none;
+  }
+}
+

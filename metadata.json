@@ -1,0 +1,8 @@
+{
+  "name": " BattleSound Enhancer",
+  "description": "Adds immersive sound effects to your attack animations for a more dynamic and engaging gaming experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
